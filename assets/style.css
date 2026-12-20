@@ -54,6 +54,8 @@ strong { font-weight: 600; }
 
 .serif { font-family: var(--serif); letter-spacing: 0.04em; font-weight: 400; }
 .muted { color: var(--muted); font-size: 0.86em; font-weight: 400; }
+.nowrap { white-space: nowrap; }
+.br-m { display: none; }
 .text-center { text-align: center; }
 .mt-16 { margin-top: 16px; }
 .mt-24 { margin-top: 24px; }
@@ -358,7 +360,8 @@ h3 { margin: 0 0 10px; font-size: 1.12rem; font-weight: 500; line-height: 1.5; l
 .price-table tr:last-child td, .compare-table tr:last-child td { border-bottom: none; }
 .compare-table td:first-child { width: 22%; font-weight: 500; color: var(--charcoal); }
 .compare-table .is-led { background: #F6F0E7; }
-.table-note { margin-top: 14px; font-size: 0.78rem; line-height: 1.75; color: #7A7168; }
+.table-note { margin-top: 14px; font-size: 0.78rem; line-height: 1.75; color: #7A7168; text-wrap: balance; }
+.card p { text-wrap: balance; }
 .table-note a { text-decoration: underline; text-underline-offset: 3px; }
 
 /* LED price panel (index / dark section) */
@@ -369,10 +372,11 @@ h3 { margin: 0 0 10px; font-size: 1.12rem; font-weight: 500; line-height: 1.5; l
   margin: 18px 0 16px; background: var(--line); border: 1px solid var(--line);
 }
 .price-grid > div {
-  display: flex; justify-content: space-between; gap: 12px; align-items: baseline;
+  display: flex; justify-content: space-between; gap: 2px 12px; align-items: baseline; flex-wrap: wrap;
   background: var(--white); padding: 15px 18px; font-size: 0.88rem; line-height: 1.5;
 }
-.price-grid strong { color: var(--bronze); font-weight: 600; white-space: nowrap; }
+.price-grid > div > span { white-space: nowrap; }
+.price-grid strong { color: var(--bronze); font-weight: 600; white-space: nowrap; margin-left: auto; }
 
 /* ---------- FAQ ---------- */
 .faq-list { border-top: 1px solid var(--line); }
@@ -405,6 +409,7 @@ h3 { margin: 0 0 10px; font-size: 1.12rem; font-weight: 500; line-height: 1.5; l
 }
 .page-hero h1 .serif { letter-spacing: 0.06em; font-size: 1.08em; }
 .page-hero p { max-width: 740px; font-size: 0.99rem; line-height: 1.9; color: #5C544D; }
+.page-hero p:not(.eyebrow) { text-wrap: balance; }
 
 /* ---------- Gallery slots ---------- */
 .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
@@ -589,6 +594,7 @@ h3 { margin: 0 0 10px; font-size: 1.12rem; font-weight: 500; line-height: 1.5; l
 }
 
 @media (max-width: 640px) {
+  .br-m { display: inline; }
   .container { padding: 0 20px; }
   .header-inner { padding: 0 20px; height: 64px; gap: 10px; }
   .brand-en { font-size: 1.5rem; }
