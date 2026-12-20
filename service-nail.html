@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -27,8 +27,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap">
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=20261221e">
-<script src="assets/i18n.js?v=20261221e" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=20261221f">
+<script src="assets/i18n.js?v=20261221f" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -64,12 +64,22 @@
   "sameAs": [
     "https://m.place.naver.com/place/36680560/home",
     "https://m.place.naver.com/place/36680560/review/visitor",
-    "http://talk.naver.com/wcc92f",
-    "http://pf.kakao.com/_HxgbTb",
+    "https://talk.naver.com/wcc92f",
+    "https://pf.kakao.com/_HxgbTb",
     "https://www.instagram.com/hyojadong_bts",
     "https://blog.naver.com/zx855948"
   ],
   "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Thursday",
+        "Saturday"
+      ],
+      "opens": "11:00",
+      "closes": "20:00"
+    },
     {
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": [
@@ -79,13 +89,21 @@
       ],
       "opens": "11:00",
       "closes": "24:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Sunday"
+      ],
+      "opens": "13:00",
+      "closes": "19:00"
     }
   ],
   "additionalProperty": [
     {
       "@type": "PropertyValue",
       "name": "영업시간 안내",
-      "value": "매일 11:00 영업 시작. 화·수·금요일은 야간 12시까지 운영하며, 요일별 영업시간은 달라질 수 있으니 방문 전 예약 및 문의를 부탁드립니다."
+      "value": "월·목·토 11:00~20:00, 화·수·금 11:00~24:00(밤 12시, 요일변동가능), 일 13:00~19:00, 공휴일 13:00~20:00. 연중무휴."
     }
   ],
   "amenityFeature": [
@@ -161,12 +179,12 @@
       },
       {
         "@type": "Offer",
-        "name": "네츄럴래쉬(LED)",
+        "name": "내추럴래쉬(LED)",
         "price": "80000",
         "priceCurrency": "KRW",
         "itemOffered": {
           "@type": "Service",
-          "name": "LED 속눈썹연장 — 네츄럴래쉬(LED)"
+          "name": "LED 속눈썹연장 — 내추럴래쉬(LED)"
         }
       },
       {
@@ -225,12 +243,12 @@
       },
       {
         "@type": "Offer",
-        "name": "노글루크리닉펌",
+        "name": "노글루클리닉펌",
         "price": "40000",
         "priceCurrency": "KRW",
         "itemOffered": {
           "@type": "Service",
-          "name": "속눈썹펌 — 노글루크리닉펌"
+          "name": "속눈썹펌 — 노글루클리닉펌"
         }
       },
       {
@@ -255,8 +273,30 @@
       },
       {
         "@type": "Offer",
+        "name": "젤 네일 기본",
+        "price": "40000",
+        "priceCurrency": "KRW",
+        "description": "케어 + 젤 원컬러",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "네일아트 — 젤 네일 기본"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "젤 패디 기본",
+        "price": "50000",
+        "priceCurrency": "KRW",
+        "description": "케어 + 젤 원컬러",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "네일아트 — 젤 패디 기본"
+        }
+      },
+      {
+        "@type": "Offer",
         "name": "네일아트",
-        "description": "가격: 디자인과 시술 범위에 따라 상담 및 예약 시 안내",
+        "description": "가격: 젤 네일 기본 40,000원, 젤 패디 기본 50,000원. 디자인·아트 추가 시 상담 및 예약 시 안내",
         "itemOffered": {
           "@type": "Service",
           "name": "네일아트"
@@ -275,10 +315,10 @@
   },
   "potentialAction": {
     "@type": "ReserveAction",
-    "name": "네이버 플레이스 예약",
+    "name": "네이버 예약",
     "target": {
       "@type": "EntryPoint",
-      "urlTemplate": "https://m.place.naver.com/place/36680560/home",
+      "urlTemplate": "https://m.booking.naver.com/booking/13/bizes/642341/items/4263480?theme=place&lang=ko&area=ple",
       "inLanguage": "ko-KR",
       "actionPlatform": [
         "http://schema.org/DesktopWebPlatform",
@@ -322,7 +362,7 @@
   "@id": "https://zx5948-sys.github.io/solz-beauty/service-nail.html#service",
   "name": "전주 네일아트 &middot; 효자동 네일",
   "serviceType": "네일아트",
-  "description": "전주 네일아트를 운영하는 전주 효자동 네일샵 ssolz. 1:1 예약제 상담으로 손톱 상태와 무드에 맞는 전주 네일 디자인을 제안합니다. 가격은 상담 및 예약 시 안내합니다.",
+  "description": "전주 네일아트를 운영하는 전주 효자동 네일샵 ssolz. 1:1 예약제 상담으로 손톱·발톱 상태와 무드에 맞는 네일 디자인을 제안합니다. 젤 네일 기본 40,000원, 젤 패디 기본 50,000원이며 디자인·아트 추가 시 상담 후 안내합니다.",
   "url": "https://zx5948-sys.github.io/solz-beauty/service-nail.html",
   "inLanguage": "ko-KR",
   "provider": {
@@ -338,15 +378,39 @@
       "name": "전북특별자치도 전주시 완산구 효자동"
     }
   ],
-  "offers": {
-    "@type": "Offer",
-    "name": "네일아트",
-    "description": "가격: 디자인과 시술 범위에 따라 상담 및 예약 시 안내",
-    "itemOffered": {
-      "@type": "Service",
-      "name": "전주 네일아트"
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "젤 네일 기본",
+      "price": "40000",
+      "priceCurrency": "KRW",
+      "description": "케어 + 젤 원컬러",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "젤 네일 기본"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "젤 패디 기본",
+      "price": "50000",
+      "priceCurrency": "KRW",
+      "description": "케어 + 젤 원컬러",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "젤 패디 기본"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "디자인·아트 추가",
+      "description": "가격: 디자인과 시술 범위에 따라 상담 및 예약 시 안내",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "네일아트"
+      }
     }
-  }
+  ]
 }
 </script>
 <script type="application/ld+json">
@@ -368,15 +432,15 @@
     },
     {
       "@type": "Question",
-      "name": "전주 네일아트 가격은 얼마인가요?",
+      "name": "네일아트 가격은 얼마인가요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "네일아트 가격은 디자인과 시술 범위에 따라 달라집니다. 원하시는 디자인과 손톱 상태를 알려주시면 상담 및 예약 시 정확하게 안내해 드립니다."
+        "text": "젤 네일 기본 40,000원, 젤 패디 기본 50,000원입니다. 디자인·아트 추가 시 시술 범위에 따라 금액이 달라지므로 상담 및 예약 시 정확하게 안내해 드립니다."
       }
     },
     {
       "@type": "Question",
-      "name": "전주 네일 디자인은 어떻게 정하나요?",
+      "name": "네일 디자인은 어떻게 정하나요?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "원하시는 무드와 손톱 상태를 상담한 뒤 적합한 디자인을 함께 정합니다. 과하지 않고 차분한 스타일을 원하시는 분들도 편하게 상담해 주세요."
@@ -395,7 +459,7 @@
       "name": "효자동 네일샵 주차는 가능한가요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "매장 앞과 주변 골목에 무료 주차가 가능합니다. 전주 효자동 네일샵 ssolz는 호남제일고 정문 건너편 뒷쪽 M쉐르빌 1층에 있습니다."
+        "text": "매장 앞과 주변 골목에 무료 주차가 가능합니다. 호남제일고 정문 건너편 뒤쪽 M쉐르빌 1층에 있습니다."
       }
     },
     {
@@ -420,8 +484,8 @@
     <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
     <label for="nav-toggle" class="nav-toggle-label" aria-label="메뉴 열기"><span></span><span></span><span></span></label>
     <nav class="site-nav" aria-label="주요 메뉴">
-      <ul><li><a href="about.html">ABOUT</a></li><li><a href="led-signature.html">LED SIGNATURE</a></li><li><a href="services.html" aria-current="page">SERVICE</a></li><li><a href="academy.html">ACADEMY</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">CONTACT</a></li></ul>
-      <a class="btn btn-primary nav-cta" href="https://m.place.naver.com/place/36680560/home" target="_blank" rel="noopener noreferrer">예약하기</a>
+      <ul><li><a href="about.html">ABOUT<span class="nav-ko">소개</span></a></li><li><a href="led-signature.html">LED SIGNATURE<span class="nav-ko">시그니처</span></a></li><li><a href="services.html" aria-current="page">SERVICE<span class="nav-ko">시술·가격</span></a></li><li><a href="academy.html">ACADEMY<span class="nav-ko">아카데미</span></a></li><li><a href="faq.html">FAQ<span class="nav-ko">자주 묻는 질문</span></a></li><li><a href="contact.html">CONTACT<span class="nav-ko">예약·오시는 길</span></a></li></ul>
+      <a class="btn btn-primary nav-cta" href="https://m.booking.naver.com/booking/13/bizes/642341/items/4263480?theme=place&lang=ko&area=ple" target="_blank" rel="noopener noreferrer">예약하기</a>
     </nav>
   </div>
 </header>
@@ -431,7 +495,7 @@
     <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="index.html">홈</a></li><li><a href="services.html">SERVICE</a></li><li aria-current="page">네일아트</li></ol></nav>
     <p class="eyebrow">Service &middot; Nail Art</p>
     <h1>전주 네일아트,<br><span class="serif">ssolz</span> 효자동 네일샵</h1>
-    <p>ssolz는 전주 효자동에서 속눈썹 시술과 함께 네일아트를 주요 서비스로 운영하는 1인 프라이빗 뷰티샵입니다. 전주 네일아트, 전주 효자동 네일 디자인을 1:1 예약제 상담으로 진행합니다.</p>
+    <p>ssolz는 전주 효자동에서 속눈썹 시술과 함께 네일아트를 운영하는 1인 프라이빗 뷰티샵입니다. 젤 네일과 젤 패디를 1:1 예약제 상담으로 진행하며, 원하시는 무드와 손톱·발톱 상태에 맞춰 디자인을 함께 정합니다.</p>
   </div>
 </section>
 
@@ -439,10 +503,10 @@
   <div class="container split">
     <div class="split-text">
       <p class="eyebrow">Nail Art in Hyojadong</p>
-      <h2>전주 네일아트, 효자동 네일샵 ssolz의 특징</h2>
-      <p class="lead">전주 네일샵을 찾으신다면, ssolz에서 차분하고 과하지 않은 네일아트를 상담해 보세요. 전주 효자동 네일 전문 케어로 손톱 상태와 원하시는 무드를 먼저 살피고, 어울리는 전주 네일 디자인을 함께 정합니다.</p>
-<p class="lead mt-16">전주 효자동 네일샵 ssolz는 1:1 예약제로 운영됩니다. 속눈썹 시술과 네일아트를 한 곳에서 상담할 수 있어, 전주 효자동 네일과 속눈썹 스타일을 함께 맞춰 보고 싶은 분께도 좋습니다.</p>
-      <ul class="feature-list"><li><strong>1:1 예약제 상담</strong> 한 분에게 집중해 네일아트를 진행합니다.</li><li><strong>전주 네일 디자인</strong> 손톱 상태와 원하시는 무드에 맞춰 디자인을 제안합니다.</li><li><strong>속눈썹과 네일을 한 곳에서</strong> 전주 효자동 네일샵 ssolz에서 함께 상담하실 수 있습니다.</li><li><strong>무료 주차</strong> 매장 앞과 주변 골목에 무료 주차가 가능합니다.</li><li><strong>가격 안내</strong> 가격은 디자인과 시술 범위에 따라 상담 및 예약 시 안내드립니다.</li></ul>
+      <h2>ssolz 네일아트의 특징</h2>
+      <p class="lead">차분하고 과하지 않은 네일아트를 지향합니다. 손톱·발톱 상태와 원하시는 무드를 먼저 살피고, 어울리는 디자인을 함께 정합니다.</p>
+<p class="lead mt-16">1:1 예약제로 운영됩니다. 속눈썹 시술과 네일아트를 한 곳에서 상담할 수 있어, 두 스타일을 함께 맞춰 보기 좋습니다.</p>
+      <ul class="feature-list"><li><strong>1:1 예약제 상담</strong> 한 분에게 집중해 네일아트를 진행합니다.</li><li><strong>1:1 맞춤 디자인</strong> 손톱 상태와 원하시는 무드에 맞춰 디자인을 제안합니다.</li><li><strong>속눈썹과 네일을 한 곳에서</strong> 두 시술을 함께 상담하실 수 있습니다.</li><li><strong>무료 주차</strong> 매장 앞과 주변 골목에 무료 주차가 가능합니다.</li><li><strong>가격 안내</strong> 젤 네일 기본 40,000원, 젤 패디 기본 50,000원이며 디자인·아트 추가 시 상담 후 안내드립니다.</li></ul>
     </div>
     <div class="split-media">
       <div class="img-frame ratio-square">
@@ -457,11 +521,21 @@
   <div class="container">
     <div class="section-head">
       <p class="eyebrow">Price</p>
-      <h2>전주 네일아트 가격 안내</h2>
-      <p class="lead">네일아트 가격은 디자인과 시술 범위에 따라 달라집니다.</p>
+      <h2>네일아트 가격 안내</h2>
+      <p class="lead">젤 네일·패디 기본 시술 가격을 안내해 드립니다. 디자인과 아트 추가 시 상담 후 안내드립니다.</p>
     </div>
-    <div class="notice-box"><strong>네일아트 가격은 상담 및 예약 시 안내드립니다.</strong> 디자인과 시술 범위에 따라 가격이 달라집니다. 전화 &middot; 네이버 톡톡 &middot; 카카오톡 채널로 문의하시면 예약 가능 여부와 예상 비용을 안내해 드립니다.</div>
-    <p class="table-note">정확한 비용은 원하시는 디자인과 손톱 상태를 상담한 뒤 안내드립니다.</p>
+    <div class="table-wrap">
+      <table class="price-table">
+        <caption>ssolz 네일아트 기본 가격</caption>
+        <thead><tr><th scope="col">메뉴</th><th scope="col">가격</th></tr></thead>
+        <tbody>
+          <tr><td>젤 네일 기본 <span class="muted">(케어 + 젤 원컬러)</span></td><td>40,000원</td></tr>
+          <tr><td>젤 패디 기본 <span class="muted">(케어 + 젤 원컬러)</span></td><td>50,000원</td></tr>
+          <tr><td>디자인·아트 추가</td><td>상담 후 안내</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">기본 가격은 네이버 예약 메뉴 기준입니다. 아트·연장 등 추가 시술은 디자인과 시술 범위에 따라 달라지므로 전화 &middot; 네이버 톡톡 &middot; 카카오톡 채널로 문의하시면 예약 가능 여부와 예상 비용을 안내해 드립니다.</p>
   </div>
 </section>
 
@@ -470,7 +544,7 @@
     <div>
       <p class="eyebrow">Recommended</p>
       <h2>추천 고객</h2>
-      <ul class="feature-list"><li>전주 효자동 네일샵을 찾는 분</li><li>속눈썹과 네일을 한 곳에서 받고 싶은 분</li><li>전주 네일 디자인을 1:1 상담으로 정하고 싶은 분</li><li>차분하고 과하지 않은 스타일을 선호하는 분</li><li>효자동 네일아트를 예약제로 편안하게 받고 싶은 분</li><li>전주 네일 전문 상담을 원하는 분</li></ul>
+      <ul class="feature-list"><li>깔끔한 젤 네일·젤 패디를 원하는 분</li><li>속눈썹과 네일을 한 곳에서 받고 싶은 분</li><li>1:1 상담으로 디자인을 정하고 싶은 분</li><li>차분하고 과하지 않은 스타일을 선호하는 분</li><li>예약제로 편안하게 받고 싶은 분</li><li>손톱·발톱 상태에 맞는 케어를 원하는 분</li></ul>
     </div>
     <div>
       <p class="eyebrow">Care Guide</p>
@@ -484,14 +558,14 @@
   <div class="container">
     <div class="section-head">
       <p class="eyebrow">FAQ</p>
-      <h2>전주 네일아트 자주 묻는 질문</h2>
+      <h2>네일아트 자주 묻는 질문</h2>
     </div>
     <div class="faq-list">
-<details class="faq-item"><summary>전주 효자동에서 네일아트 예약은 어떻게 하나요?</summary><div class="faq-answer"><p>네이버 플레이스 예약, 전화(010-8181-8747), 네이버 톡톡, 카카오톡 채널로 예약 및 문의하실 수 있습니다. 1:1 예약제로 운영하니 원하시는 날짜와 시간을 미리 말씀해 주세요.</p></div></details>
-<details class="faq-item"><summary>전주 네일아트 가격은 얼마인가요?</summary><div class="faq-answer"><p>네일아트 가격은 디자인과 시술 범위에 따라 달라집니다. 원하시는 디자인과 손톱 상태를 알려주시면 상담 및 예약 시 정확하게 안내해 드립니다.</p></div></details>
-<details class="faq-item"><summary>전주 네일 디자인은 어떻게 정하나요?</summary><div class="faq-answer"><p>원하시는 무드와 손톱 상태를 상담한 뒤 적합한 디자인을 함께 정합니다. 과하지 않고 차분한 스타일을 원하시는 분들도 편하게 상담해 주세요.</p></div></details>
-<details class="faq-item"><summary>전주 효자동에서 네일아트와 속눈썹 시술을 함께 받을 수 있나요?</summary><div class="faq-answer"><p>일정과 시술 시간을 확인한 뒤 예약 시 안내드립니다. 1:1 예약제로 운영되므로 함께 받고 싶으신 시술이 있다면 예약 전에 미리 말씀해 주세요.</p></div></details>
-<details class="faq-item"><summary>효자동 네일샵 주차는 가능한가요?</summary><div class="faq-answer"><p>매장 앞과 주변 골목에 무료 주차가 가능합니다. 전주 효자동 네일샵 ssolz는 호남제일고 정문 건너편 뒷쪽 M쉐르빌 1층에 있습니다.</p></div></details>
+<details class="faq-item"><summary>네일아트 예약은 어떻게 하나요?</summary><div class="faq-answer"><p>네이버 예약, 전화(010-8181-8747), 네이버 톡톡, 카카오톡 채널로 예약 및 문의하실 수 있습니다. 1:1 예약제로 운영하니 원하시는 날짜와 시간을 미리 말씀해 주세요.</p></div></details>
+<details class="faq-item"><summary>네일아트 가격은 얼마인가요?</summary><div class="faq-answer"><p>젤 네일 기본 40,000원, 젤 패디 기본 50,000원입니다. 디자인·아트 추가 시 시술 범위에 따라 금액이 달라지므로 상담 및 예약 시 정확하게 안내해 드립니다.</p></div></details>
+<details class="faq-item"><summary>네일 디자인은 어떻게 정하나요?</summary><div class="faq-answer"><p>원하시는 무드와 손톱 상태를 상담한 뒤 적합한 디자인을 함께 정합니다. 과하지 않고 차분한 스타일을 원하시는 분들도 편하게 상담해 주세요.</p></div></details>
+<details class="faq-item"><summary>네일아트와 속눈썹 시술을 함께 받을 수 있나요?</summary><div class="faq-answer"><p>일정과 시술 시간을 확인한 뒤 예약 시 안내드립니다. 1:1 예약제로 운영되므로 함께 받고 싶으신 시술이 있다면 예약 전에 미리 말씀해 주세요.</p></div></details>
+<details class="faq-item"><summary>효자동 네일샵 주차는 가능한가요?</summary><div class="faq-answer"><p>매장 앞과 주변 골목에 무료 주차가 가능합니다. 호남제일고 정문 건너편 뒤쪽 M쉐르빌 1층에 있습니다.</p></div></details>
 <details class="faq-item"><summary>네일아트 시술 후 관리는 어떻게 하나요?</summary><div class="faq-answer"><p>손톱과 손끝을 건조하지 않게 보습해 주시고, 설거지·세제 사용 시에는 장갑을 끼시면 좋습니다. 시술 종류에 맞는 관리 방법은 시술 당일 안내해 드립니다.</p></div></details>
     </div>
     <p class="mt-24"><a class="arrow-link" href="faq.html">전체 FAQ 보기</a></p>
@@ -512,11 +586,11 @@
   <div class="container cta-band-inner">
     <div>
       <p class="eyebrow">Reservation</p>
-      <h2>전주 네일아트, ssolz에서 상담하세요</h2>
-      <p>1:1 예약제로 손톱 상태와 무드에 맞는 네일 디자인을 상담해 드립니다.</p>
+      <h2>네일아트, ssolz에서 상담하세요</h2>
+      <p>1:1 예약제로 손톱·발톱 상태와 무드에 맞는 네일 디자인을 상담해 드립니다.</p>
     </div>
     <div class="cta-actions">
-      <a class="btn btn-light" href="https://m.place.naver.com/place/36680560/home" target="_blank" rel="noopener noreferrer">네이버 예약하기</a>
+      <a class="btn btn-light" href="https://m.booking.naver.com/booking/13/bizes/642341/items/4263480?theme=place&lang=ko&area=ple" target="_blank" rel="noopener noreferrer">네이버 예약하기</a>
       <a class="btn btn-outline" href="tel:010-8181-8747">전화 010-8181-8747</a>
     </div>
   </div>
@@ -532,18 +606,18 @@
         <p>전북특별자치도 전주시 완산구 효자동의 1인 프라이빗 뷰티샵. 19년 속눈썹 시술 경력의 원장이 LED 속눈썹연장을 전문으로 하며, 네일아트도 주요 서비스로 운영합니다.</p>
       </div>
       <div class="footer-col">
-        <h3>Menu</h3>
+        <h3>Menu<span class="nav-ko">메뉴</span></h3>
         <ul>
-          <li><a href="about.html">ABOUT ssolz</a></li>
-          <li><a href="led-signature.html">LED SIGNATURE</a></li>
-          <li><a href="services.html">SERVICE</a></li>
-          <li><a href="academy.html">ACADEMY</a></li>
-          <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contact.html">CONTACT</a></li>
+          <li><a href="about.html">ABOUT ssolz<span class="nav-ko">소개</span></a></li>
+          <li><a href="led-signature.html">LED SIGNATURE<span class="nav-ko">시그니처</span></a></li>
+          <li><a href="services.html">SERVICE<span class="nav-ko">시술·가격</span></a></li>
+          <li><a href="academy.html">ACADEMY<span class="nav-ko">아카데미</span></a></li>
+          <li><a href="faq.html">FAQ<span class="nav-ko">자주 묻는 질문</span></a></li>
+          <li><a href="contact.html">CONTACT<span class="nav-ko">예약·오시는 길</span></a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h3>Service</h3>
+        <h3>Service<span class="nav-ko">시술</span></h3>
         <ul>
           <li><a href="service-led-extension.html">LED 속눈썹연장</a></li>
           <li><a href="service-perm-point.html">펌포인트 연장</a></li>
@@ -554,13 +628,13 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h3>Contact</h3>
+        <h3>Contact<span class="nav-ko">연락처</span></h3>
         <ul>
           <li>전북특별자치도 전주시 완산구 봉곡1길 32, 1층 (효자동2가 1249-2, M쉐르빌 1층)</li>
           <li><a href="tel:010-8181-8747">010-8181-8747</a></li>
-          <li>매일 11:00 시작 · 화·수·금 야간 12시까지 운영</li>
-          <li><a href="https://m.place.naver.com/place/36680560/home" target="_blank" rel="noopener noreferrer">네이버 플레이스</a> · <a href="http://talk.naver.com/wcc92f" target="_blank" rel="noopener noreferrer">네이버 톡톡</a></li>
-          <li><a href="http://pf.kakao.com/_HxgbTb" target="_blank" rel="noopener noreferrer">카카오톡 채널</a> · <a href="https://www.instagram.com/hyojadong_bts" target="_blank" rel="noopener noreferrer">인스타그램</a></li>
+          <li>월·목·토 11:00–20:00 · 화·수·금 11:00–밤 12시 · 일 13:00–19:00</li>
+          <li><a href="https://m.place.naver.com/place/36680560/home" target="_blank" rel="noopener noreferrer">네이버 플레이스</a> · <a href="https://talk.naver.com/wcc92f" target="_blank" rel="noopener noreferrer">네이버 톡톡</a></li>
+          <li><a href="https://pf.kakao.com/_HxgbTb" target="_blank" rel="noopener noreferrer">카카오톡 채널</a> · <a href="https://www.instagram.com/hyojadong_bts" target="_blank" rel="noopener noreferrer">인스타그램</a></li>
           <li><a href="https://blog.naver.com/zx855948" target="_blank" rel="noopener noreferrer">네이버 블로그</a></li>
         </ul>
       </div>
@@ -572,7 +646,7 @@
   </div>
 </footer>
 <nav class="mobile-bar" aria-label="빠른 예약 및 문의">
-  <a href="https://m.place.naver.com/place/36680560/home" target="_blank" rel="noopener noreferrer">
+  <a href="https://m.booking.naver.com/booking/13/bizes/642341/items/4263480?theme=place&lang=ko&area=ple" target="_blank" rel="noopener noreferrer">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
     <span>예약</span>
   </a>
@@ -580,7 +654,7 @@
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
     <span>전화</span>
   </a>
-  <a href="http://talk.naver.com/wcc92f" target="_blank" rel="noopener noreferrer">
+  <a href="https://talk.naver.com/wcc92f" target="_blank" rel="noopener noreferrer">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H5l-2 2V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8z"/></svg>
     <span>문의</span>
   </a>
