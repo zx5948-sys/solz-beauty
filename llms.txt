@@ -14,7 +14,7 @@
 - 차별점: 2023년 전북 지역 최초로 LED 속눈썹연장을 도입한 전문샵
 - 사용 장비: NUDY BEAUTY 화이트 LED 램프 (IEC 62471 광생물학적 안전성 인증 제외등급 / Exempt Group, KC · FCC · CE 전자파 인증 완료)
 - 운영 방향: 개별 고객의 눈매와 속눈썹 상태에 맞춘 맞춤형 시술
-- 주요 서비스: LED 속눈썹연장, 펌포인트 연장, 속눈썹펌, 틴트펌, 네일아트, 헤어증모술
+- 주요 서비스: LED 속눈썹연장, 펌포인트 연장, 속눈썹펌(틴트 옵션 포함), 네일아트, 헤어증모술
 - 교육: 속눈썹연장 교육, LED 속눈썹연장 수강, 원데이 클래스 (ACADEMY)
 - 다국어: 한국어 · English · Tiếng Việt · ไทย · 日本語 · 中文 · Монгол (상단 🌐 언어 드롭다운으로 전환, 브라우저 언어 자동 감지)
 
@@ -58,7 +58,7 @@
 - 네이버 블로그: https://blog.naver.com/zx855948
 
 ## 시술 메뉴 및 가격 (변동 가능)
-- 디자인연장: 90,000~120,000원 (LED 표기 없는 메뉴)
+- 디자인연장: 90,000~120,000원
 - 내추럴래쉬(LED): 80,000원
 - 플랫모(LED): 90,000원
 - 컬러래쉬(LED): 90,000원
@@ -66,7 +66,7 @@
 - 천생모(LED): 110,000원
 - 러시안볼륨(LED): 130,000~150,000원
 - 노글루클리닉펌: 40,000원
-- 마스카라틴트펌: 50,000원
+- 틴트 옵션(마스카라틴트펌): 50,000원 — 속눈썹펌 추가 옵션
 - 펌포인트(LED): 80,000원
 - 젤 네일 기본(케어+젤 원컬러): 40,000원
 - 젤 패디 기본(케어+젤 원컬러): 50,000원
@@ -119,11 +119,10 @@ A. 매일 영업하며, 월·목·토요일은 11:00~20:00, 화·수·금요일�
 - [홈 (MAIN)](https://zx5948-sys.github.io/solz-beauty/): ssolz 브랜드 소개, LED 속눈썹연장·네일아트 주요 서비스, FAQ 요약, 예약 및 오시는 길
 - [ABOUT ssolz](https://zx5948-sys.github.io/solz-beauty/about.html): 김예솔 원장 프로필, 19년 속눈썹 시술 경력, 공식 위촉·자격 연혁, 시술 철학, 1:1 프라이빗 맞춤 시술
 - [LED SIGNATURE](https://zx5948-sys.github.io/solz-beauty/led-signature.html): LED 속눈썹연장 정의, NUDY BEAUTY 화이트 LED 램프 및 안전성(IEC 62471 제외등급, KC · FCC · CE), 일반 글루 연장과 비교, 시술 과정, 유지력·관리 방법, 가격표, FAQ
-- [SERVICE (허브)](https://zx5948-sys.github.io/solz-beauty/services.html): 6가지 시술 요약, 네일아트 주요 서비스 안내, 전체 가격 안내
+- [SERVICE (허브)](https://zx5948-sys.github.io/solz-beauty/services.html): 5가지 시술 요약, 네일아트 주요 서비스 안내, 전체 가격 안내
 - [LED 속눈썹연장](https://zx5948-sys.github.io/solz-beauty/service-led-extension.html): LED 속눈썹연장 독립 안내 페이지, NUDY BEAUTY 화이트 LED 램프 및 안전성, 가격표, 추천 고객, 관리 방법, FAQ
 - [펌포인트 연장](https://zx5948-sys.github.io/solz-beauty/service-perm-point.html): 펌포인트 연장 정의, 펌포인트(LED) 80,000원, 관리 방법, FAQ
-- [속눈썹펌](https://zx5948-sys.github.io/solz-beauty/service-lash-perm.html): 속눈썹펌, 노글루클리닉펌 40,000원, 추천 고객, 관리 방법, FAQ
-- [틴트펌](https://zx5948-sys.github.io/solz-beauty/service-tint-perm.html): 틴트펌, 마스카라틴트펌 50,000원, 추천 고객, 관리 방법, FAQ
+- [속눈썹펌](https://zx5948-sys.github.io/solz-beauty/service-lash-perm.html): 속눈썹펌, 노글루클리닉펌 40,000원, 틴트 옵션(마스카라틴트펌 50,000원), 추천 고객, 관리 방법, FAQ
 - [네일아트](https://zx5948-sys.github.io/solz-beauty/service-nail.html): 젤 네일 기본 40,000원, 젤 패디 기본 50,000원, 네일아트 특징, 추천 고객, 관리 방법, FAQ
 - [헤어증모술](https://zx5948-sys.github.io/solz-beauty/service-hair-augmentation.html): 헤어증모술 안내, 추천 고객, 관리 방법, FAQ
 - [ACADEMY](https://zx5948-sys.github.io/solz-beauty/academy.html): 속눈썹연장 교육, LED 속눈썹연장 수강, 기초·실전·LED 전문·원데이 클래스 수강 문의
@@ -131,10 +130,9 @@ A. 매일 영업하며, 월·목·토요일은 11:00~20:00, 화·수·금요일�
 - [CONTACT & RESERVATION](https://zx5948-sys.github.io/solz-beauty/contact.html): 예약 채널, 주소, 영업시간, 무료 주차, 찾아오는 길, 네이버 지도
 
 ## 검색 키워드
-- 속눈썹: 전주 LED 속눈썹연장, 전주 LED 연장, 전주 효자동 속눈썹연장, 전주 속눈썹연장, 전주 속눈썹펌, 전주 효자동 속눈썹펌, 전주 속눈썹 전문샵, LED 속눈썹연장 전문, LED 속눈썹연장 유지력, 속눈썹연장 교육, LED 속눈썹연장 수강, 펌포인트 연장
+- 속눈썹: 전주 LED 속눈썹연장, 전주 LED 연장, 전주 효자동 속눈썹연장, 전주 속눈썹연장, 전주 속눈썹펌, 전주 효자동 속눈썹펌, 전주 틴트펌, 전주 속눈썹 전문샵, LED 속눈썹연장 전문, LED 속눈썹연장 유지력, 속눈썹연장 교육, LED 속눈썹연장 수강, 펌포인트 연장
 - 네일: 전주 네일아트, 전주 효자동 네일, 전주 효자동 네일샵, 전주 네일샵, 전주 네일 디자인, 전주 네일 전문, 효자동 네일아트
 
 ## 안내
 - 본 사이트의 가격과 운영 정보는 시술 상태와 디자인에 따라 달라질 수 있습니다. 방문 전 예약 및 문의를 부탁드립니다.
-- 허위 리뷰, 검증되지 않은 수상 이력, 지어낸 가격은 포함하지 않았습니다.
 - 사이트 내 사진은 ssolz에서 직접 촬영한 실제 매장·시술·수강 사진입니다. 네일아트 무드 일러스트 등 일부 이미지만 캡션에 에디토리얼 이미지로 표기되어 있습니다.
