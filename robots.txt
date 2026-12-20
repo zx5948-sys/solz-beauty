@@ -1,4 +1,43 @@
+# SOLZ 쏠즈 효자동뷰티샵 공식 홈페이지
+# 검색엔진 및 AI 검색 크롤러의 정상적인 접근을 허용합니다.
+
 User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: NaverBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://zx5948-sys.github.io/solz-beauty/sitemap.xml

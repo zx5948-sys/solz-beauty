@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200" role="img" aria-labelledby="nailTitle nailDesc">
+  <title id="nailTitle">SOLZ 네일아트 무드 오브제 일러스트</title>
+  <desc id="nailDesc">아이보리와 웜베이지, 브론즈, 차콜 팔레트의 세라믹 접시와 유리병, 실크 리본을 미니멀하게 표현한 에디토리얼 무드 일러스트. 실제 시술 사진이 아닙니다.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8F5F0"/>
+      <stop offset="1" stop-color="#EBE2D7"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EFE7DB"/>
+      <stop offset="1" stop-color="#D8C8B4"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="0.55" stop-color="#F1E6D6" stop-opacity="0.52"/>
+      <stop offset="1" stop-color="#D9C6AE" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B79A79"/>
+      <stop offset="1" stop-color="#8A6F52"/>
+    </linearGradient>
+    <linearGradient id="dish1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E5D8C7"/>
+      <stop offset="1" stop-color="#C9B7A0"/>
+    </linearGradient>
+    <linearGradient id="dish2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A98C6C"/>
+      <stop offset="1" stop-color="#7E6548"/>
+    </linearGradient>
+    <linearGradient id="dish3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#544E48"/>
+      <stop offset="1" stop-color="#2B2724"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.2  0 0 0 0 0.18  0 0 0 0 0.15  0 0 0 0.055 0"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <circle cx="860" cy="330" r="270" fill="#DFD3C3" opacity="0.55"/>
+  <circle cx="860" cy="330" r="270" fill="none" stroke="#967B5E" stroke-opacity="0.25" stroke-width="2"/>
+
+  <!-- silk ribbon -->
+  <path d="M-40 980 C230 860 340 1090 610 960 C850 845 960 1010 1240 870" fill="none" stroke="#967B5E" stroke-opacity="0.32" stroke-width="26" stroke-linecap="round"/>
+  <path d="M-40 1008 C230 888 340 1118 610 988 C850 873 960 1038 1240 898" fill="none" stroke="#F8F5F0" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- travertine platforms -->
+  <ellipse cx="610" cy="1010" rx="430" ry="48" fill="#3E3935" opacity="0.12" filter="url(#soft)"/>
+  <rect x="150" y="660" width="900" height="300" rx="34" fill="url(#plate)"/>
+  <rect x="150" y="660" width="900" height="16" rx="8" fill="#F8F5F0" opacity="0.65"/>
+  <g stroke="#967B5E" stroke-opacity="0.16" stroke-width="2">
+    <line x1="190" y1="760" x2="1010" y2="760"/>
+    <line x1="190" y1="840" x2="1010" y2="840"/>
+  </g>
+
+  <!-- frosted bottle -->
+  <ellipse cx="330" cy="672" rx="92" ry="20" fill="#3E3935" opacity="0.14" filter="url(#soft)"/>
+  <rect x="268" y="392" width="124" height="268" rx="30" fill="url(#bottle)" stroke="#967B5E" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="300" y="336" width="60" height="72" rx="12" fill="url(#bronze)"/>
+  <rect x="300" y="336" width="60" height="14" rx="7" fill="#D2BBA0" opacity="0.55"/>
+  <rect x="288" y="430" width="12" height="180" rx="6" fill="#FFFFFF" opacity="0.75"/>
+
+  <!-- ceramic dishes with muted pigment -->
+  <g>
+    <ellipse cx="590" cy="782" rx="170" ry="66" fill="#3E3935" opacity="0.15" filter="url(#soft)"/>
+    <ellipse cx="580" cy="742" rx="158" ry="82" fill="url(#dish1)"/>
+    <ellipse cx="580" cy="732" rx="120" ry="58" fill="#F2EBE0"/>
+    <ellipse cx="566" cy="712" rx="58" ry="26" fill="#FFFFFF" opacity="0.45"/>
+  </g>
+  <g>
+    <ellipse cx="846" cy="684" rx="128" ry="56" fill="#3E3935" opacity="0.16" filter="url(#soft)"/>
+    <ellipse cx="838" cy="650" rx="118" ry="64" fill="url(#dish2)"/>
+    <ellipse cx="838" cy="640" rx="84" ry="44" fill="#C2A786"/>
+    <ellipse cx="816" cy="624" rx="36" ry="16" fill="#E6D2B8" opacity="0.5"/>
+  </g>
+  <g>
+    <ellipse cx="798" cy="488" rx="112" ry="48" fill="#3E3935" opacity="0.16" filter="url(#soft)"/>
+    <ellipse cx="790" cy="456" rx="102" ry="56" fill="url(#dish3)"/>
+    <ellipse cx="790" cy="446" rx="70" ry="36" fill="#4F4943"/>
+    <ellipse cx="770" cy="432" rx="28" ry="12" fill="#8E857B" opacity="0.55"/>
+  </g>
+  <g>
+    <ellipse cx="470" cy="902" rx="86" ry="34" fill="#3E3935" opacity="0.12" filter="url(#soft)"/>
+    <ellipse cx="462" cy="880" rx="76" ry="38" fill="#F8F5F0" stroke="#DFD3C3" stroke-width="3"/>
+    <ellipse cx="462" cy="876" rx="44" ry="20" fill="#EBE2D7"/>
+  </g>
+
+  <!-- palette dots -->
+  <g>
+    <circle cx="1010" cy="760" r="30" fill="#DFD3C3"/>
+    <circle cx="1010" cy="840" r="30" fill="#967B5E"/>
+    <circle cx="1010" cy="920" r="30" fill="#3E3935"/>
+  </g>
+
+  <!-- fine lines -->
+  <g fill="none" stroke="#967B5E" stroke-opacity="0.35" stroke-width="2">
+    <path d="M120 260 A80 80 0 0 1 200 180"/>
+    <path d="M120 290 A110 110 0 0 1 230 190"/>
+    <circle cx="1046" cy="966" r="42"/>
+  </g>
+
+  <rect width="1200" height="1200" fill="transparent" filter="url(#grain)" opacity="0.5"/>
+</svg>

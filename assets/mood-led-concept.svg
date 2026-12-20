@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200" role="img" aria-labelledby="ledTitle ledDesc">
+  <title id="ledTitle">SOLZ LED 속눈썹연장 컨셉 아트워크</title>
+  <desc id="ledDesc">아이보리 배경 위에 브론즈 골드 컬러의 속눈썹 모양 곡선과 LED 빛줄기를 추상적으로 표현한 에디토리얼 컨셉 아트워크. 실제 시술 사진이 아닙니다.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8F5F0"/>
+      <stop offset="1" stop-color="#EBE2D7"/>
+    </linearGradient>
+    <linearGradient id="arch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EBE2D7"/>
+      <stop offset="1" stop-color="#DFD3C3"/>
+    </linearGradient>
+    <linearGradient id="led" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#F4E9D8"/>
+      <stop offset="1" stop-color="#E4D2BA"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#967B5E"/>
+      <stop offset="1" stop-color="#B79A79"/>
+    </linearGradient>
+    <linearGradient id="pedestal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E7DCCC"/>
+      <stop offset="1" stop-color="#CBB9A3"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFF7EA" stop-opacity="0.95"/>
+      <stop offset="0.55" stop-color="#F3E3C8" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#F3E3C8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="glowBlur" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.2  0 0 0 0 0.18  0 0 0 0 0.15  0 0 0 0.055 0"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+
+  <!-- gallery arch -->
+  <path d="M285 1010 V560 A315 315 0 0 1 915 560 V1010 Z" fill="url(#arch)" opacity="0.9"/>
+  <path d="M285 1010 V560 A315 315 0 0 1 915 560 V1010" fill="none" stroke="#967B5E" stroke-opacity="0.28" stroke-width="2"/>
+  <path d="M350 1010 V575 A250 250 0 0 1 850 575 V1010" fill="none" stroke="#F8F5F0" stroke-opacity="0.55" stroke-width="2"/>
+
+  <!-- LED light bar with soft glow -->
+  <circle cx="300" cy="640" r="230" fill="url(#glow)"/>
+  <rect x="276" y="410" width="30" height="440" rx="15" fill="#F4E9D8" filter="url(#glowBlur)" opacity="0.9"/>
+  <rect x="284" y="420" width="16" height="420" rx="8" fill="url(#led)" stroke="#967B5E" stroke-opacity="0.55" stroke-width="2"/>
+  <line x1="292" y1="450" x2="292" y2="810" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- light rays -->
+  <g stroke="#967B5E" stroke-opacity="0.22" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M322 470 Q470 430 560 450"/>
+    <path d="M322 560 Q450 545 545 575"/>
+    <path d="M322 650 Q450 660 530 700"/>
+    <path d="M322 740 Q430 770 500 815"/>
+  </g>
+
+  <!-- pedestal shadow + pedestal -->
+  <ellipse cx="612" cy="1005" rx="330" ry="34" fill="#3E3935" opacity="0.14" filter="url(#soft)"/>
+  <rect x="372" y="918" width="480" height="62" rx="14" fill="url(#pedestal)"/>
+  <rect x="372" y="918" width="480" height="10" rx="5" fill="#F8F5F0" opacity="0.5"/>
+  <ellipse cx="612" cy="905" rx="225" ry="22" fill="#3E3935" opacity="0.10" filter="url(#soft)"/>
+
+  <!-- abstract lash fan: fine curved fibers -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M600 908 C560 780 430 690 352 610" stroke="#3E3935" stroke-opacity="0.75" stroke-width="3.4"/>
+    <path d="M604 908 C570 760 470 650 414 548" stroke="url(#bronze)" stroke-width="3.2"/>
+    <path d="M608 908 C585 750 520 610 486 492" stroke="#3E3935" stroke-opacity="0.8" stroke-width="3.2"/>
+    <path d="M612 908 C600 740 570 590 552 446" stroke="url(#bronze)" stroke-width="3.4"/>
+    <path d="M616 908 C620 735 615 575 615 420" stroke="#3E3935" stroke-opacity="0.82" stroke-width="3.4"/>
+    <path d="M620 908 C638 740 660 590 682 448" stroke="url(#bronze)" stroke-width="3.4"/>
+    <path d="M624 908 C655 750 705 610 742 500" stroke="#3E3935" stroke-opacity="0.78" stroke-width="3.2"/>
+    <path d="M628 908 C672 765 755 655 818 560" stroke="url(#bronze)" stroke-width="3.2"/>
+    <path d="M632 908 C685 785 790 700 876 626" stroke="#3E3935" stroke-opacity="0.7" stroke-width="3.2"/>
+    <!-- shorter inner fibers -->
+    <path d="M602 902 C574 800 476 728 420 672" stroke="#967B5E" stroke-opacity="0.65" stroke-width="2.2"/>
+    <path d="M610 900 C596 790 540 690 506 604" stroke="#3E3935" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M618 900 C632 790 676 690 704 610" stroke="#967B5E" stroke-opacity="0.68" stroke-width="2.2"/>
+    <path d="M627 902 C660 805 738 730 792 676" stroke="#3E3935" stroke-opacity="0.42" stroke-width="2"/>
+    <!-- base knot -->
+    <path d="M572 908 Q612 884 652 908" stroke="#3E3935" stroke-opacity="0.85" stroke-width="3.2"/>
+    <path d="M586 918 Q612 902 638 918" stroke="#967B5E" stroke-width="2.4"/>
+  </g>
+
+  <!-- tip dots -->
+  <g fill="#967B5E">
+    <circle cx="352" cy="610" r="5"/>
+    <circle cx="414" cy="548" r="5"/>
+    <circle cx="486" cy="492" r="5"/>
+    <circle cx="552" cy="446" r="5.5"/>
+    <circle cx="615" cy="420" r="5.5"/>
+    <circle cx="682" cy="448" r="5.5"/>
+    <circle cx="742" cy="500" r="5"/>
+    <circle cx="818" cy="560" r="5"/>
+    <circle cx="876" cy="626" r="5"/>
+  </g>
+
+  <!-- fine decorative arcs -->
+  <g fill="none" stroke="#967B5E" stroke-opacity="0.3" stroke-width="1.6">
+    <path d="M930 380 A90 90 0 0 1 1010 300"/>
+    <path d="M948 420 A130 130 0 0 1 1060 310"/>
+    <circle cx="196" cy="356" r="46"/>
+    <circle cx="196" cy="356" r="5" fill="#967B5E" stroke="none"/>
+  </g>
+
+  <rect width="1200" height="1200" fill="transparent" filter="url(#grain)" opacity="0.5"/>
+</svg>
