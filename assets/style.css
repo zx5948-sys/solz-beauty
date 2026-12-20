@@ -253,6 +253,32 @@ h3 { margin: 0 0 10px; font-size: 1.12rem; font-weight: 500; line-height: 1.5; l
 .img-frame.ratio-square img { aspect-ratio: 1 / 1; object-fit: cover; }
 .editorial-caption { margin-top: 10px; font-size: 0.72rem; line-height: 1.6; color: #80766D; letter-spacing: 0; }
 
+/* ---------- Director profile & credentials ---------- */
+.portrait-frame img,
+.lamp-frame img { aspect-ratio: 4 / 5; object-fit: cover; }
+.portrait-frame img { object-position: center 20%; }
+.lamp-frame img { object-position: center 45%; }
+.director-split { align-items: center; }
+.career-layout { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr); gap: 56px; align-items: start; }
+.career-timeline { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.career-timeline li { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 20px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.career-date { font-family: var(--serif); font-size: 1.12rem; line-height: 1.5; letter-spacing: 0.02em; color: var(--bronze); font-variant-numeric: lining-nums; font-feature-settings: "lnum" 1; }
+.career-body h3 { margin: 0 0 4px; font-size: 0.98rem; font-weight: 500; line-height: 1.62; }
+.career-body p { margin: 0; font-size: 0.86rem; line-height: 1.78; color: #5C544D; }
+.career-aside .img-frame img { aspect-ratio: 4 / 5; object-fit: cover; }
+.lamp-cert-title { font-size: 1rem; }
+.lamp-cert-figure { margin: 26px 0 0; max-width: 430px; }
+.lamp-cert-figure img { width: 100%; height: auto; mix-blend-mode: multiply; }
+.lamp-cert-figure .editorial-caption { margin-top: 8px; }
+
+.director-band-card { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 40px; align-items: center; padding: 30px 34px; background: var(--white); border: 1px solid var(--line); }
+.director-band-text h2 { margin: 0 0 6px; font-size: clamp(1.5rem, 2.4vw, 2rem); }
+.director-band-role { margin-bottom: 18px; font-size: 0.86rem; font-weight: 500; letter-spacing: 0.01em; color: var(--bronze); }
+.director-band-list { list-style: none; display: grid; gap: 8px; margin: 0; padding: 0; }
+.director-band-list li { position: relative; padding-left: 18px; font-size: 0.85rem; line-height: 1.7; color: #5C544D; }
+.director-band-list li::before { content: ""; position: absolute; left: 0; top: 0.85em; width: 8px; height: 1px; background: var(--bronze); }
+.director-band-list time { margin-right: 5px; font-family: var(--serif); font-size: 0.96rem; letter-spacing: 0.02em; color: var(--bronze); white-space: nowrap; }
+
 /* ---------- Stats ---------- */
 .stat-grid {
   display: grid; grid-template-columns: repeat(3, 1fr);
@@ -538,6 +564,9 @@ h3 { margin: 0 0 10px; font-size: 1.12rem; font-weight: 500; line-height: 1.5; l
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }
   .info-grid { grid-template-columns: 1fr; }
   .price-grid { grid-template-columns: repeat(2, 1fr); }
+  .career-layout { grid-template-columns: 1fr; gap: 34px; }
+  .career-aside { max-width: 420px; }
+  .director-band-card { grid-template-columns: 170px minmax(0, 1fr); gap: 28px; padding: 26px 26px; }
 }
 
 @media (max-width: 860px) {
@@ -590,6 +619,10 @@ h3 { margin: 0 0 10px; font-size: 1.12rem; font-weight: 500; line-height: 1.5; l
   .map-frame { aspect-ratio: 4 / 3; }
   .faq-item summary { padding-right: 30px; font-size: 0.95rem; }
   .faq-answer { padding-right: 0; }
+  .career-timeline li { grid-template-columns: 1fr; gap: 4px; padding: 18px 0; }
+  .career-aside { max-width: none; }
+  .director-band-card { grid-template-columns: 1fr; gap: 22px; padding: 24px 20px; }
+  .director-band-media { max-width: 180px; }
 }
 
 /* ---------- Compact mobile hero (phones & in-app browsers) ---------- */

@@ -9,12 +9,33 @@
 - 지역: 전북특별자치도 전주시 완산구 효자동 (전주 신시가지)
 - 매장 형태: 1인 프라이빗 뷰티샵 · 1:1 예약제
 - 경력: 19년 속눈썹 시술 경력
+- 대표 원장: 김예솔 (ssolz-효자동뷰티샵 대표 원장)
 - 핵심 전문 분야: LED 속눈썹연장
 - 차별점: 2023년 전북 지역 최초로 LED 속눈썹연장을 도입한 전문샵
+- 사용 장비: NUDY BEAUTY 화이트 LED 램프 (IEC 62471 광생물학적 안전성 인증 제외등급 / Exempt Group, KC · FCC · CE 전자파 인증 완료)
 - 운영 방향: 개별 고객의 눈매와 속눈썹 상태에 맞춘 맞춤형 시술
 - 주요 서비스: LED 속눈썹연장, 펌포인트 연장, 속눈썹펌, 틴트펌, 네일아트, 헤어증모술
 - 교육: 속눈썹연장 교육, LED 속눈썹연장 수강, 원데이 클래스 (ACADEMY)
 - 다국어: 한국어 · English · Tiếng Việt · ไทย · 日本語 · 中文 · Монгол (상단 🌐 언어 드롭다운으로 전환, 브라우저 언어 자동 감지)
+
+## 원장 프로필 및 공식 이력
+- 대표 원장: 김예솔 (19년 속눈썹 시술 경력)
+- 프로필 사진: https://zx5948-sys.github.io/solz-beauty/assets/photos/director-profile.webp
+- 2026.05 국제미용교육나눔협회(ISBE) 공식 교육인증센터 (속눈썹 분야 · 효자동뷰티샵 / 쏠즈 아카데미) · 전북 1권역 협회 인증 교육과정 운영·관리 위촉
+- 2025.05 뷰티PT 속눈썹 분야 마스터 위촉
+- 2023.03 K뷰티전문가연합회(FKBP) 속눈썹 강사자격증 취득 · LED 속눈썹연장 인증샵 (HWAINN BEAUTY, 전북 최초 도입)
+- 2020.01 반하다 뷰티 아카데미 브로우 리프트·라미네이션 수료
+- 2016.10 Oshare 퍼펙트컬(Perfect Curl) 프로 과정 수료
+- 2016.03 일본 Marie-Rush-Lash 에어리 볼륨래쉬 공인기술자(Certified Stylist)
+- 2016.02 이에스국제뷰티아카데미 BEP 반영구강사과정 인증 · 천생모 디플로마
+
+## LED 램프 및 안전성 (WHITE LED LASH SYSTEM)
+- 사용 장비: NUDY BEAUTY 화이트 LED 램프
+- 피부·안구 안전: IEC 62471 (RG0 Exempt Group), IECEE CB 인증
+- 광생물학적 안전성: RG0 (Exempt · 제외등급) — 자연광 수준 이하로 눈·피부에 무해해 별도 보호 패치 없이도 안전하게 시술 가능
+- 전자파·전자기기 안전: EMC, KC, CE, FCC 인증
+- 전용 글루(접착제) 안전: 환경부 안전기준확인 인증, MMA 불검출 시험 완료
+- 매장 램프 실제 사진: https://zx5948-sys.github.io/solz-beauty/assets/photos/led-lamp.webp
 
 ## 주소 및 연락처
 - 도로명 주소: 전북특별자치도 전주시 완산구 봉곡1길 32, 1층 (효자동2가 1249-2, M쉐르빌 1층)
@@ -95,10 +116,10 @@ A. 매일 영업하며, 월·목·토요일은 11:00~20:00, 화·수·금요일�
 
 ## 주요 페이지
 - [홈 (MAIN)](https://zx5948-sys.github.io/solz-beauty/): ssolz 브랜드 소개, LED 속눈썹연장·네일아트 주요 서비스, FAQ 요약, 예약 및 오시는 길
-- [ABOUT ssolz](https://zx5948-sys.github.io/solz-beauty/about.html): 원장 소개, 19년 속눈썹 시술 경력, 시술 철학, 1:1 프라이빗 맞춤 시술
-- [LED SIGNATURE](https://zx5948-sys.github.io/solz-beauty/led-signature.html): LED 속눈썹연장 정의, 일반 글루 연장과 비교, 시술 과정, 유지력·관리 방법, 가격표, FAQ
+- [ABOUT ssolz](https://zx5948-sys.github.io/solz-beauty/about.html): 김예솔 원장 프로필, 19년 속눈썹 시술 경력, 공식 위촉·자격 연혁, 시술 철학, 1:1 프라이빗 맞춤 시술
+- [LED SIGNATURE](https://zx5948-sys.github.io/solz-beauty/led-signature.html): LED 속눈썹연장 정의, NUDY BEAUTY 화이트 LED 램프 및 안전성(IEC 62471 제외등급, KC · FCC · CE), 일반 글루 연장과 비교, 시술 과정, 유지력·관리 방법, 가격표, FAQ
 - [SERVICE (허브)](https://zx5948-sys.github.io/solz-beauty/services.html): 6가지 시술 요약, 네일아트 주요 서비스 안내, 전체 가격 안내
-- [LED 속눈썹연장](https://zx5948-sys.github.io/solz-beauty/service-led-extension.html): LED 속눈썹연장 독립 안내 페이지, 가격표, 추천 고객, 관리 방법, FAQ
+- [LED 속눈썹연장](https://zx5948-sys.github.io/solz-beauty/service-led-extension.html): LED 속눈썹연장 독립 안내 페이지, NUDY BEAUTY 화이트 LED 램프 및 안전성, 가격표, 추천 고객, 관리 방법, FAQ
 - [펌포인트 연장](https://zx5948-sys.github.io/solz-beauty/service-perm-point.html): 펌포인트 연장 정의, 펌포인트(LED) 80,000원, 관리 방법, FAQ
 - [속눈썹펌](https://zx5948-sys.github.io/solz-beauty/service-lash-perm.html): 속눈썹펌, 노글루클리닉펌 40,000원, 추천 고객, 관리 방법, FAQ
 - [틴트펌](https://zx5948-sys.github.io/solz-beauty/service-tint-perm.html): 틴트펌, 마스카라틴트펌 50,000원, 추천 고객, 관리 방법, FAQ
