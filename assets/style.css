@@ -622,6 +622,8 @@ h3 { margin: 0 0 10px; font-size: 1.12rem; font-weight: 500; line-height: 1.5; l
   .price-table, .compare-table { font-size: 0.88rem; }
   .price-table th, .price-table td, .compare-table th, .compare-table td { padding: 12px 13px; }
   .cta-band { padding: 56px 0; }
+  .cta-actions { width: 100%; display: grid; grid-template-columns: 1fr; gap: 10px; }
+  .cta-actions .btn { width: 100%; }
   .map-frame { aspect-ratio: 4 / 3; }
   .faq-item summary { padding-right: 30px; font-size: 0.95rem; }
   .faq-answer { padding-right: 0; }
