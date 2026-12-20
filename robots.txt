@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zx5948-sys.github.io/solz-beauty/sitemap.xml

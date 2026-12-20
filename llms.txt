@@ -1,0 +1,25 @@
+# ssolz-효자동뷰티샵
+
+> 전주 효자동 1인 프라이빗 뷰티샵. 19년 속눈썹 시술 경력의 LED 속눈썹연장 전문샵이며, 네일아트도 주요 서비스로 운영합니다.
+
+- 주소: 전북특별자치도 전주시 완산구 봉곡1길 32, 1층 (효자동2가)
+- 전화: 010-8181-8747
+- 예약·영업시간: 네이버 플레이스에서 확인 (https://m.place.naver.com/place/36680560/review/visitor)
+- 핵심 서비스: LED 속눈썹연장, 일반 속눈썹연장, 펌포인트 연장, 속눈썹펌, 틴트펌, 네일아트, 헤어증모술
+- 교육: 속눈썹연장 기초·실전, LED 속눈썹연장 전문 교육, 원데이 클래스
+
+## 주요 페이지
+- [about.html](https://zx5948-sys.github.io/solz-beauty/about.html)
+- [academy.html](https://zx5948-sys.github.io/solz-beauty/academy.html)
+- [contact.html](https://zx5948-sys.github.io/solz-beauty/contact.html)
+- [faq.html](https://zx5948-sys.github.io/solz-beauty/faq.html)
+- [index.html](https://zx5948-sys.github.io/solz-beauty/index.html)
+- [led.html](https://zx5948-sys.github.io/solz-beauty/led.html)
+- [nail.html](https://zx5948-sys.github.io/solz-beauty/nail.html)
+- [service-classic-extension.html](https://zx5948-sys.github.io/solz-beauty/service-classic-extension.html)
+- [service-hair.html](https://zx5948-sys.github.io/solz-beauty/service-hair.html)
+- [service-lash-perm.html](https://zx5948-sys.github.io/solz-beauty/service-lash-perm.html)
+- [service-led-extension.html](https://zx5948-sys.github.io/solz-beauty/service-led-extension.html)
+- [service-nail.html](https://zx5948-sys.github.io/solz-beauty/service-nail.html)
+- [service-perm-point.html](https://zx5948-sys.github.io/solz-beauty/service-perm-point.html)
+- [service-tint-perm.html](https://zx5948-sys.github.io/solz-beauty/service-tint-perm.html)
