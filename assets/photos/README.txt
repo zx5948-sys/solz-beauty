@@ -6,7 +6,8 @@ ssolz 실제 시술·수강·매장 사진 보관 폴더
 
 현재 사용 중인 사진
 - salon-room.webp            : 1:1 프라이빗 시술실 (index 히어로, 갤러리 04, about, 헤어증모술)
-- salon-led-bed.webp         : LED 전용 램프가 놓인 시술 베드 (index Brand Story)
+- hero-bg.webp               : index 메인 히어로 배경 (어두운 웜 에스프레소 실크·트래버틴 스톤 무드 이미지, 생성 이미지·텍스트 없음)
+- salon-led-bed.webp         : LED 전용 램프가 놓인 시술 베드 (현재 사이트 미사용·보관용 실사 사진)
 - led-model.webp             : LED 속눈썹연장 옆얼굴 (index Brand Story, led-signature)
 - led-closeup.webp           : LED 속눈썹연장 클로즈업 (index LED 섹션, service-led-extension)
 - led-result.webp            : LED 속눈썹연장 정면 (index 갤러리 01)
