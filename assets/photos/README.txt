@@ -15,8 +15,8 @@ ssolz 실제 시술·수강·매장 사진 보관 폴더
 - led-closeup.webp           : LED 속눈썹연장 눈 뜬 측면 클로즈업 1:1 (index LED 섹션, service-led-extension) — 원본 261220194218-6fbf50.jpg
 - led-result.webp            : LED 속눈썹연장 옆모습 눈 감은 컬 라인 4:5 (index 갤러리 01) — 원본 261220194217-db3ed4.jpg
 - led-result-side.webp       : LED 속눈썹연장 양쪽 눈 감은 결과 4:5 (about 원장 섹션) — 원본 261220194219-b60674.jpg
-- perm-point.webp            : 펌포인트 연장 (service-perm-point)
-- lash-perm.webp             : 속눈썹펌 (service-lash-perm)
+- perm-point.webp            : 펌포인트 연장 측면 컷 (service-perm-point)
+- lash-perm.webp             : 펌포인트 연장 눈 감고 내려다본 클로즈업 컷 (service-lash-perm)
 - tint-perm.webp             : 마스카라틴트펌 (service-tint-perm)
 - tint-perm-portrait.webp    : 마스카라틴트펌 4:5 크롭 (index 갤러리 02)
 - academy-class.webp         : LED 속눈썹연장 수업 실습 (academy)
