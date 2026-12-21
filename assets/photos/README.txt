@@ -11,10 +11,10 @@ ssolz 실제 시술·수강·매장 사진 보관 폴더
 - led-lamp.webp              : 매장 시술 베드에 설치된 NUDY BEAUTY 화이트 LED 램프 실제 사진 (led-signature, service-led-extension)
 - led-cert-badges.webp       : WHITE LED LASH SYSTEM 인증 마크·시험 결과표 크롭 (NUDY BEAUTY 공식 게시물, 인스타 UI 제거·흰 배경 정리, led-signature·service-led-extension 안전성 섹션에 multiply 배치)
 - salon-led-bed.webp         : LED 전용 램프가 놓인 시술 베드 (현재 사이트 미사용·보관용 실사 사진)
-- led-model.webp             : LED 속눈썹연장 옆얼굴 (index Brand Story, led-signature)
-- led-closeup.webp           : LED 속눈썹연장 클로즈업 (index LED 섹션, service-led-extension)
-- led-result.webp            : LED 속눈썹연장 정면 (index 갤러리 01)
-- led-result-side.webp       : LED 속눈썹연장 후 눈매 (about 원장 섹션)
+- led-model.webp             : LED 속눈썹연장 자연광 내리깐 눈매 1:1 (index Brand Story, led-signature) — 원본 261220194214-97595c.jpg
+- led-closeup.webp           : LED 속눈썹연장 눈 뜬 측면 클로즈업 1:1 (index LED 섹션, service-led-extension) — 원본 261220194218-6fbf50.jpg
+- led-result.webp            : LED 속눈썹연장 옆모습 눈 감은 컬 라인 4:5 (index 갤러리 01) — 원본 261220194217-db3ed4.jpg
+- led-result-side.webp       : LED 속눈썹연장 양쪽 눈 감은 결과 4:5 (about 원장 섹션) — 원본 261220194219-b60674.jpg
 - perm-point.webp            : 펌포인트 연장 (service-perm-point)
 - lash-perm.webp             : 속눈썹펌 (service-lash-perm)
 - tint-perm.webp             : 마스카라틴트펌 (service-tint-perm)
