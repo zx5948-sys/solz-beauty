@@ -6,7 +6,8 @@ ssolz 실제 시술·수강·매장 사진 보관 폴더
 
 현재 사용 중인 사진
 - salon-room.webp            : 1:1 프라이빗 시술실 (index 히어로, 갤러리 04, about, 헤어증모술)
-- hero-bg.webp               : index 메인 히어로 배경 (어두운 웜 에스프레소 실크·트래버틴 스톤 무드 이미지, 생성 이미지·텍스트 없음)
+- hero-ssolz-banner-20261224.webp : index 메인 히어로 배너 (16:9, 화이트 마블·햇살 그림자 위 SSOLZ / PRIVATE BEAUTY SHOP · JEONJU 세리프 텍스트 + 흰 난초 가지·드로퍼 병·골드 트위저, 1672×941 원본을 웹용으로 변환)
+- hero-bg.webp               : 이전 index 메인 히어로 배경 (어두운 웜 에스프레소 실크·트래버틴 스톤 무드 이미지, 생성 이미지·텍스트 없음 — 현재 미사용·보관용)
 - director-profile.webp      : 대표 김예솔 원장 프로필 사진 (index 원장 소개, about 원장 섹션 — object-position: center 20%)
 - led-lamp.webp              : 매장 시술 베드에 설치된 NUDY BEAUTY 화이트 LED 램프 실제 사진 (led-signature, service-led-extension)
 - led-cert-badges.webp       : WHITE LED LASH SYSTEM 인증 마크·시험 결과표 크롭 (NUDY BEAUTY 공식 게시물, 인스타 UI 제거·흰 배경 정리, led-signature·service-led-extension 안전성 섹션에 multiply 배치)
