@@ -184,10 +184,11 @@ html:not([data-lang="ko"]) .nav-ko { display: none; }
 .inline-link { color: var(--charcoal); border-bottom: 1px solid var(--sand); transition: color 0.2s, border-color 0.2s; }
 .inline-link:hover { color: var(--bronze); border-color: var(--bronze); }
 
-/* ---------- Hero (main) ---------- */
+/* ---------- Hero (main) — light ivory tone matching marble banner ---------- */
 .hero {
   position: relative; overflow: hidden;
-  background: var(--charcoal); color: var(--ivory);
+  background: #FAF8F4; color: #231F1D;
+  border-bottom: 1px solid #E5DFD5;
 }
 .hero-banner { max-width: 1920px; margin: 0 auto; background: #E9E4DC; }
 .hero-bg {
@@ -196,26 +197,29 @@ html:not([data-lang="ko"]) .nav-ko { display: none; }
 }
 .hero-content {
   position: relative; z-index: 3; width: 100%; max-width: var(--maxw);
-  margin: 0 auto; padding: 64px 28px 76px;
+  margin: 0 auto; padding: 52px 28px 60px;
 }
 .eyebrow {
   margin: 0 0 14px; font-size: 0.68rem; font-weight: 600;
   letter-spacing: 0.26em; text-transform: uppercase; color: var(--bronze);
 }
-.hero .eyebrow { color: #E8DCCB; }
+.hero .eyebrow { color: #7C6650; }
 .hero h1 {
-  margin: 16px 0 22px; font-size: clamp(2.2rem, 5.2vw, 3.9rem);
-  font-weight: 300; line-height: 1.24; letter-spacing: -0.025em; color: #FBF8F3;
-  text-shadow: 0 2px 24px rgba(20, 18, 16, 0.25);
+  margin: 12px 0 14px; font-size: clamp(2rem, 4.8vw, 3.5rem);
+  font-weight: 300; line-height: 1.22; letter-spacing: -0.025em; color: #231F1D;
 }
 .hero h1 .serif { font-size: 1.12em; letter-spacing: 0.08em; }
-.hero p { max-width: 620px; font-size: 1.02rem; line-height: 1.85; color: rgba(248, 245, 240, 0.95); text-shadow: 0 1px 14px rgba(16, 13, 11, 0.5); }
+.hero .hero-lead { max-width: 620px; font-size: 1rem; line-height: 1.8; color: #5A5149; }
+.hero .hero-actions { margin-top: 24px; gap: 12px; }
+.hero .hero-actions .btn-primary { background: #231F1D; border-color: #231F1D; color: #FFFDF9; }
+.hero .hero-actions .btn-primary:hover { background: var(--bronze); border-color: var(--bronze); }
+.hero .hero-actions .btn-outline-dark { background: transparent; border-color: #231F1D; color: #231F1D; }
+.hero .hero-actions .btn-outline-dark:hover { background: #231F1D; color: #FFFDF9; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
 .hero-badges {
-  display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 34px; padding-top: 22px;
-  border-top: 1px solid rgba(248, 245, 240, 0.24);
-  font-size: 0.78rem; letter-spacing: 0.05em; color: rgba(248, 245, 240, 0.92);
-  text-shadow: 0 1px 12px rgba(16, 13, 11, 0.45);
+  display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 24px; padding-top: 16px;
+  border-top: 1px solid #E5DFD5;
+  font-size: 0.78rem; letter-spacing: 0.04em; color: #6A6159;
 }
 .hero-badges span::before { content: "\2014"; margin-right: 8px; color: var(--bronze-light); }
 
@@ -630,18 +634,21 @@ h3 { margin: 0 0 10px; font-size: 1.12rem; font-weight: 500; line-height: 1.5; l
 /* ---------- Compact mobile hero (phones & in-app browsers) ---------- */
 @media (max-width: 760px) {
   .hero { min-height: 0; }
-  .hero-content { padding-top: 40px; padding-bottom: 36px; }
+  .hero-content { padding-top: 22px; padding-bottom: 20px; }
   .hero .eyebrow {
-    margin-bottom: 10px; font-size: 0.6rem; line-height: 1.6; letter-spacing: 0.16em;
+    margin-bottom: 6px; font-size: 0.58rem; line-height: 1.5; letter-spacing: 0.14em;
   }
   .hero h1 {
-    margin: 8px 0 14px; font-size: clamp(1.9rem, 8.4vw, 2.3rem); line-height: 1.22;
+    margin: 0 0 8px; font-size: clamp(1.5rem, 6.8vw, 1.9rem); line-height: 1.2;
   }
-  .hero-lead, .hero p { font-size: 0.93rem; line-height: 1.68; }
-  .hero-actions { margin-top: 20px; gap: 10px; }
+  .hero .hero-lead { font-size: 0.86rem; line-height: 1.55; }
   .hero-actions .btn { padding: 12px 16px; font-size: 0.77rem; letter-spacing: 0.06em; min-height: 44px; }
+  .hero .hero-actions { margin-top: 14px; gap: 8px; }
+  .hero .hero-actions .btn {
+    flex: 1 1 0; min-width: 0; padding: 11px 10px; font-size: 0.76rem; letter-spacing: 0.04em; min-height: 44px;
+  }
   .hero-badges {
-    margin-top: 22px; padding-top: 14px; gap: 4px 18px; font-size: 0.74rem;
+    margin-top: 14px; padding-top: 12px; gap: 4px 16px; font-size: 0.7rem; line-height: 1.5;
   }
 }
 
