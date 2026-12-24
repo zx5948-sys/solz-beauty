@@ -209,6 +209,9 @@ html:not([data-lang="ko"]) .nav-ko { display: none; }
   font-weight: 300; line-height: 1.22; letter-spacing: -0.025em; color: #231F1D;
 }
 .hero h1 .serif { font-size: 1.12em; letter-spacing: 0.08em; }
+.hero h1 .h1-sub { white-space: nowrap; }
+.hero h1 .h1-dash { font-family: var(--serif); font-size: 0.8em; font-weight: 400; letter-spacing: 0; color: #7C6650; margin: 0 0.14em; }
+.hero h1 .h1-ko { font-size: 0.44em; font-weight: 600; letter-spacing: 0.1em; color: var(--bronze); white-space: nowrap; }
 .hero .hero-lead { max-width: 620px; font-size: 1rem; line-height: 1.8; color: #5A5149; }
 .hero .hero-actions { margin-top: 24px; gap: 12px; }
 .hero .hero-actions .btn-primary { background: #231F1D; border-color: #231F1D; color: #FFFDF9; }
